@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #090A10;
+  --color-navy: #111323;
+  --color-navy-soft: #171A2E;
+  --color-violet-dark: #302047;
+  --color-purple-muted: #7651A3;
+  --color-magenta: #E94B91;
+  --color-orange: #FF854A;
+  --color-cyan: #48C9E8;
+  --color-ink: #F3F1F5;
+  --color-ink-muted: #A9A4B8;
+
+  --font-display: "Barlow Condensed", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #090A10;
+    color: #F3F1F5;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #090A10;
+    color: #F3F1F5;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FF854A;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle editorial film grain overlay */
+.grain-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+}
+
+/* Chamfered / angular GTA-HUD inspired silhouettes (used sparingly) */
+.clip-chamfer-sm {
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+
+.clip-chamfer-md {
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+}
+
+.clip-chamfer-btn {
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%);
+}
+
+.clip-chamfer-hero {
+  clip-path: polygon(24px 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%, 0 24px);
+}
+
+/* Subtle technical grid texture used inside dark bands only */
+.hud-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(243, 241, 245, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 241, 245, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Tabular figures for timers & timestamps */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #090A10;
+}
+::-webkit-scrollbar-thumb {
+  background: #302047;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7651A3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
