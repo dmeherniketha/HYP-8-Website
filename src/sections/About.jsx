@@ -1,20 +1,13 @@
 
 import { motion } from 'framer-motion';
-import { Code2, Cpu, Users, Trophy, MapPin } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import aboutCollaboration from '../assets/about-collaboration.jpg';
-import { eventConfig, aboutBenefits } from '../data/eventData';
+import { eventConfig } from '../data/eventData';
 import { SectionHeader } from '../components/SectionHeader';
-
-const iconMap = {
-  Code2,
-  Cpu,
-  Users,
-  Trophy,
-};
 
 export function About() {
   return (
-    <section id="about" className="relative py-20 sm:py-24 lg:py-28 bg-[#111323]">
+    <section id="about" className="relative py-12 sm:py-16 lg:py-20 bg-[#111323]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
@@ -28,11 +21,10 @@ export function About() {
           >
             <div className="relative border border-[#F3F1F5]/14 bg-[#090A10] clip-chamfer-md overflow-hidden">
 
-              {/* Photograph */}
               <div className="aspect-[4/3] relative">
                 <img
                   src={aboutCollaboration}
-                  alt="University students collaborating intently around laptops and notebooks during a college hackathon"
+                  alt="University students collaborating during a college hackathon"
                   loading="lazy"
                   className="w-full h-full object-cover object-center"
                 />
@@ -108,53 +100,6 @@ export function About() {
           </div>
         </div>
 
-        {/* Hairline-divided 4-column benefits band */}
-        <div className="mt-14 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-[#F3F1F5]/10 bg-[#090A10]">
-
-          {aboutBenefits.map((benefit, idx) => {
-            const Icon = iconMap[benefit.icon] || Code2;
-
-            const iconColors = [
-              'text-[#FF854A]',
-              'text-[#48C9E8]',
-              'text-[#7651A3]',
-              'text-[#E94B91]',
-            ];
-
-            return (
-              <motion.div
-                key={benefit.code}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 0.45, delay: idx * 0.06 }}
-                className="p-6 border-b sm:border-b lg:border-b-0 sm:odd:border-r lg:border-r last:border-r-0 border-[#F3F1F5]/10"
-              >
-
-                <div className="flex items-center justify-between mb-4">
-                  <Icon
-                    className={`w-5 h-5 ${iconColors[idx % iconColors.length]}`}
-                    aria-hidden="true"
-                  />
-
-                  <span className="font-mono text-[10px] tracking-[0.2em] text-[#A9A4B8]">
-                    /{benefit.code}
-                  </span>
-                </div>
-
-                <h3 className="font-display text-2xl font-bold uppercase tracking-wide text-[#F3F1F5]">
-                  {benefit.title}
-                </h3>
-
-                <p className="mt-2 text-sm leading-relaxed text-[#A9A4B8]">
-                  {benefit.description}
-                </p>
-
-              </motion.div>
-            );
-          })}
-
-        </div>
       </div>
     </section>
   );

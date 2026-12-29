@@ -48,9 +48,9 @@ export const eventConfig = {
   // Registration (Update `url` when the HYP 8.0 registration page goes live)
   registration: {
     platform: 'Unstop',
-    url: 'https://unstop.com/o/Dgqxe4E?lb=UTKXcb2G&utm_medium=Share&utm_source=hitamclu38199&utm_campaign=Online_coding_challenge',
+    url: 'https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191',
     isPreviousEditionLink: true,
-    statusLabel: 'Registration Link — Editable Placeholder (HYP 7.0 Ref)',
+    statusLabel: 'Registration Link ',
     ctaLabel: 'Register Now',
     instructions: [
       {
@@ -423,7 +423,6 @@ export const prizeTiers = [
     label: 'First Runner-Up',
     amount: 'TBA',
     prevRef: '₹15,000/-',
-    description: 'Cash award, trophy, and winner certificates (exact amount editable).',
     accent: 'violet',
     featured: false,
   },
@@ -432,7 +431,6 @@ export const prizeTiers = [
     label: 'Winner — Champion',
     amount: 'TBA',
     prevRef: '₹25,000/-',
-    description: 'Top cash award, champion trophy, recognition, and certificates (exact amount editable).',
     accent: 'orange',
     featured: true,
   },
@@ -441,7 +439,6 @@ export const prizeTiers = [
     label: 'Second Runner-Up',
     amount: 'TBA',
     prevRef: '₹10,000/-',
-    description: 'Cash award, trophy, and finalist certificates (exact amount editable).',
     accent: 'cyan',
     featured: false,
   },
@@ -480,6 +477,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/ananya-dixit-797141392?utm_source=share_via&utm_content=profile&utm_medium=member_android',
       instagram: 'https://www.instagram.com/ananyadixit2x7?igsh=MWY0d2ZhOW1sNnF2Ng==',
+      github: 'https://github.com/ananyadixit-14'
     },
   },
   {
@@ -505,6 +503,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/purav-m-asher-8807b9325?utm_source=share_via&utm_content=profile&utm_medium=member_android',
       instagram: 'https://www.instagram.com/purav_asher?lqvp=a3lpYTM3ZDJ0bTc5',
+      github: 'https://github.com/PURAV1415',
     },
   },
   {
@@ -517,6 +516,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/srivalli-aruri-43083b3a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app',
       instagram: 'https://www.instagram.com/srivalliaruri?igsh=aDRxbTF6YXFoZmMw',
+      github: 'https://github.com/arurisrivalli',
     },
   },
   {
@@ -529,6 +529,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/vasanthsangishetty?utm_source=share_via&utm_content=profile&utm_medium=member_android',
       instagram: 'https://www.instagram.com/vasanth.sangishetty?lqvp=dHQxN2t0MDh1NW51',
+      github: 'https://github.com/Pi857',
     },
   },
   {
@@ -554,6 +555,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/thanuj-reddy-97b9b532b?utm_source=share_via&utm_content=profile&utm_medium=member_android',
       instagram: 'https://www.instagram.com/_itz_ktr?fqnt=OWowc2Y2YWtqOW02',
+      github: 'https://github.com/thanujreddy2007-maker'
     },
   },
   {
@@ -579,6 +581,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/praneel-balla?utm_source=share_via&utm_content=profile&utm_medium=member_android',
       instagram: 'https://www.instagram.com/praneeeel_7?evlk=cDE4aTM1MmRiejY5',
+      github: 'https://github.com/praneelballa'
     },
   },
   {
@@ -604,6 +607,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/laharipamuluru?utm_source=share_via&utm_content=profile&utm_medium=member_android',
       instagram: 'https://www.instagram.com/laharii.20?jplx=MWdobG9oODlvNnQxdQ==',
+      github: 'https://github.com/pamulurulahari12-del'
     },
   },
   {
@@ -616,6 +620,7 @@ export const crewMembers = [
     socials: {
       linkedin: 'https://www.linkedin.com/in/shamsmitha?utm_source=share_via&utm_content=profile&utm_medium=member_android',
       instagram: 'https://www.instagram.com/shamsmitha.y_31?fqnt=bjNjMmR6NzU5N3Z1',
+      github: 'https://github.com/Smitha-1202'
     },
   },
 ];

@@ -11,7 +11,7 @@ import { SectionHeader } from '../components/SectionHeader';
 export function Sponsors() {
   const visiblePartners = previousPartnersRef.filter(
     (partner) =>
-      !partner.name.toLowerCase().includes('gdg')
+      partner.name.toLowerCase().includes('unstop')
   );
 
   const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
@@ -32,7 +32,7 @@ export function Sponsors() {
           description="Sponsorship and partnership slots for HYP 8.0 are currently open. No unconfirmed logos are listed here—drop in verified partner assets inside src/data/eventData.js once confirmed."
         />
 
-        {/* Open Sponsor Slots - Cards Retained */}
+        {/* Open Sponsor Slots */}
         <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
           {sponsorSlots.map((slot, idx) => (
             <motion.div
@@ -63,8 +63,9 @@ export function Sponsors() {
           ))}
         </div>
 
-        {/* Organized By & Partners */}
+        {/* Organized By & Registration Platform */}
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 border border-[#F3F1F5]/12 bg-[#090A10]">
+
           <div className="lg:col-span-4 p-6 border-b lg:border-b-0 lg:border-r border-[#F3F1F5]/12 flex flex-col justify-center">
             <span className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#48C9E8]">
               Organized By
@@ -81,7 +82,7 @@ export function Sponsors() {
 
           <div className="lg:col-span-8 p-6">
             <div className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#A9A4B8] mb-4">
-              Partners & Venue
+              Registration Platform
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -95,7 +96,7 @@ export function Sponsors() {
                   </div>
 
                   <div className="font-mono text-[10px] text-[#A9A4B8] mt-1">
-                    {partner.role}
+                    Registration Platform
                   </div>
                 </div>
               ))}
