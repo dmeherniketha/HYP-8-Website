@@ -27,7 +27,6 @@ export const eventConfig = {
   eventDateIso: '2027-01-22T09:00:00+05:30',
   eventDateConfirmed: false,
   eventDateLabel: '22-01-2027 TO 23-01-2027',
-  registrationDeadlineLabel: 'TBA — Update in eventData.js',
   durationHours: 24,
   durationLabel: '24 Hours',
   expectedParticipants: '~200',
