@@ -1,8 +1,8 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Clock, Info } from 'lucide-react';
-import { scheduleItems, scheduleMeta } from '../data/eventData';
+import { Clock } from 'lucide-react';
+import { scheduleItems } from '../data/eventData';
 import { SectionHeader } from '../components/SectionHeader';
 
 const dayFilters = ['All', 'Day 1', 'Day 2'];
@@ -79,17 +79,6 @@ export function Schedule() {
             })}
           </div>
         </div>
-
-        {/* Reference notice */}
-        {scheduleMeta.isReference && (
-          <div className="mb-8 flex items-start gap-2.5 border-l-2 border-[#FF854A] bg-[#111323] px-4 py-3 text-xs sm:text-sm text-[#A9A4B8]">
-            <Info
-              className="w-4 h-4 text-[#FF854A] shrink-0 mt-0.5"
-              aria-hidden="true"
-            />
-            <span>{scheduleMeta.note}</span>
-          </div>
-        )}
 
         {/* Timeline rows */}
         <div className="border-t border-[#F3F1F5]/12">

@@ -63,7 +63,7 @@ export function Registration() {
               title="Lock In Your"
               accentWord="Squad"
               stars={5}
-              description="Ready to build across 24 hours with ~200 developers, designers, and engineers? Review the registration steps and checklist below."
+              description="Ready to build across 24 hours with designers, and engineers? Review the registration steps and checklist below."
             />
 
             {/* 3 Registration Steps */}

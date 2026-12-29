@@ -8,6 +8,9 @@ import {
 } from '../data/eventData';
 import { SectionHeader } from '../components/SectionHeader';
 
+// Change to true when you are ready to display sponsor slots.
+const SHOW_SPONSOR_SLOTS = false;
+
 export function Sponsors() {
   const visiblePartners = previousPartnersRef.filter(
     (partner) =>
@@ -32,36 +35,38 @@ export function Sponsors() {
           description="Sponsorship and partnership slots for HYP 8.0 are currently open. No unconfirmed logos are listed here—drop in verified partner assets inside src/data/eventData.js once confirmed."
         />
 
-        {/* Open Sponsor Slots */}
-        <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
-          {sponsorSlots.map((slot, idx) => (
-            <motion.div
-              key={slot.code}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.45, delay: idx * 0.06 }}
-              className="bg-[#090A10] border border-dashed border-[#F3F1F5]/20 p-6 flex flex-col justify-between min-h-[210px]"
-            >
-              <div>
-                <div className="flex items-center justify-end gap-2 mb-5">
-                  <span className="inline-flex items-center gap-1 font-mono text-[10px] tracking-[0.14em] uppercase px-2 py-0.5 bg-[#302047] text-[#F3F1F5] border border-[#7651A3]/50">
-                    <Plus className="w-3 h-3" aria-hidden="true" />
-                    {slot.status}
-                  </span>
+        {/* Open Sponsor Slots - Hidden until sponsors are confirmed */}
+        {SHOW_SPONSOR_SLOTS && (
+          <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
+            {sponsorSlots.map((slot, idx) => (
+              <motion.div
+                key={slot.code}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: idx * 0.06 }}
+                className="bg-[#090A10] border border-dashed border-[#F3F1F5]/20 p-6 flex flex-col justify-between min-h-[210px]"
+              >
+                <div>
+                  <div className="flex items-center justify-end gap-2 mb-5">
+                    <span className="inline-flex items-center gap-1 font-mono text-[10px] tracking-[0.14em] uppercase px-2 py-0.5 bg-[#302047] text-[#F3F1F5] border border-[#7651A3]/50">
+                      <Plus className="w-3 h-3" aria-hidden="true" />
+                      {slot.status}
+                    </span>
+                  </div>
+
+                  <h3 className="font-display text-2xl font-extrabold uppercase tracking-wide text-[#F3F1F5]">
+                    {slot.tier}
+                  </h3>
+
+                  <p className="mt-2 text-sm text-[#A9A4B8] leading-relaxed">
+                    {slot.description}
+                  </p>
                 </div>
-
-                <h3 className="font-display text-2xl font-extrabold uppercase tracking-wide text-[#F3F1F5]">
-                  {slot.tier}
-                </h3>
-
-                <p className="mt-2 text-sm text-[#A9A4B8] leading-relaxed">
-                  {slot.description}
-                </p>
-              </div>
-            </motion.div>
-          ))}
-        </div>
+              </motion.div>
+            ))}
+          </div>
+        )}
 
         {/* Organized By & Registration Platform */}
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 border border-[#F3F1F5]/12 bg-[#090A10]">

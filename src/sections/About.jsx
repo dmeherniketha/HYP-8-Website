@@ -1,7 +1,7 @@
 
 import { motion } from 'framer-motion';
 import { MapPin } from 'lucide-react';
-import aboutCollaboration from '../assets/about-collaboration.jpg';
+import aboutCollaboration from '../assets/sihpic.jpg';
 import { eventConfig } from '../data/eventData';
 import { SectionHeader } from '../components/SectionHeader';
 
@@ -62,7 +62,7 @@ export function About() {
               kicker="About The Event"
               title="Built For Serious"
               accentWord="Builders"
-              description="HYP 8.0 (Hack Your Potential) marks the eighth edition of HITAM Hackathon Club's flagship 24-hour hackathon. Focused on practical engineering, rapid prototyping, and collaborative problem-solving, the event brings together approximately 200 students from HITAM and other colleges to develop innovative solutions to real-world challenges."
+              description="HYP 8.0 (Hack Your Potential) marks the eighth edition of HITAM Hackathon Club's flagship 24-hour hackathon. Focused on practical engineering, rapid prototyping, and collaborative problem-solving, the event brings together students from HITAM and other colleges to develop innovative solutions to real-world challenges."
             />
 
             <div className="mt-7 space-y-4 border-l-2 border-[#302047] pl-5 text-[15px] leading-relaxed text-[#A9A4B8]">
@@ -99,7 +99,6 @@ export function About() {
             </div>
           </div>
         </div>
-
       </div>
     </section>
   );

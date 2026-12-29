@@ -29,7 +29,6 @@ export const eventConfig = {
   eventDateLabel: '22-01-2027 TO 23-01-2027',
   durationHours: 24,
   durationLabel: '24 Hours',
-  expectedParticipants: '~200',
   teamSizeLabel: '2–4 Members',
   participationLabel: 'Internal & External Teams',
   themeLabel: 'GenAI, Open Theme',
@@ -129,36 +128,7 @@ export const navItems = [
 ];
 
 // Section 2: About Benefits
-export const aboutBenefits = [
-  {
-    code: '01',
-    title: 'Build & Ship',
-    description:
-      'Turn an ambitious concept into a working prototype across 24 uninterrupted hours of focused engineering.',
-    icon: 'Code2',
-  },
-  {
-    code: '02',
-    title: 'Mentor Reviews',
-    description:
-      'Get direct architectural, product, and pitch feedback from technical mentors during scheduled checkpoints.',
-    icon: 'Cpu',
-  },
-  {
-    code: '03',
-    title: 'Builder Network',
-    description:
-      'Collaborate alongside ~200 developers, designers, and hardware makers from HITAM and visiting colleges.',
-    icon: 'Users',
-  },
-  {
-    code: '04',
-    title: 'Recognition & Awards',
-    description:
-      'Compete for cash prizes, winner trophies, certificates for participants, and spotlight on campus.',
-    icon: 'Trophy',
-  },
-];
+
 
 // Section 3: Domains (exact confirmed domains from HYP 7.0 — no invented tracks)
 export const domains = [
@@ -207,8 +177,7 @@ export const domains = [
 // Section 4: The 24-Hour Challenge Sprint Phases
 export const sprintStats = [
   { label: 'Duration', value: '24 HRS', sub: 'Non-stop build window' },
-  { label: 'Participants', value: '~200', sub: 'Expected builders' },
-  { label: 'Teams', value: '2–4', sub: 'Internal & external' },
+  { label: 'Teams', value: '2-4', sub: 'Members per team' },
   { label: 'Theme', value: 'OPEN', sub: 'Real-world impact' },
 ];
 
@@ -662,32 +631,32 @@ export const faqs = [
   {
     question: 'Who can participate in HYP 8.0?',
     answer:
-      'HYP 8.0 welcomes both internal (HITAM) and external college students, with around 200 expected participants. In HYP 7.0, all members of a team had to belong to the same college—confirm exact HYP 8.0 cross-college eligibility before registrations close.',
+      'HYP 8.0 welcomes both internal (HITAM) and external college students, all members of a team have to belong to the same college.',
   },
   {
     question: 'How many people can be on a team?',
     answer:
-      'Teams can typically include 2 to 4 members (based on the HYP 7.0 rulebook). Edit src/data/eventData.js if the team size changes for HYP 8.0.',
+      'Teams can typically include 2 to 4 members .',
   },
   {
     question: 'What is the registration fee?',
     answer:
-      'Registration fees for HYP 8.0 are currently TBA. As a reference, HYP 7.0 charged ₹1,000 per team for HITAM students and ₹1,200 per team for external college teams. Update once confirmed.',
+      '₹1,200 per team for HITAM students and ₹1,800 per team for external college teams.',
   },
   {
     question: 'When is the registration deadline?',
     answer:
-      'The HYP 8.0 registration deadline will be announced shortly and updated in the central event configuration. For reference, HYP 7.0 closed registrations on Feb 11, 2026 ahead of the Feb 20–21 event.',
+      '15th January 2026 is the last day of registration.',
   },
   {
     question: 'How do I register for the hackathon?',
     answer:
-      'Registration will open via the official platform linked in the Registration section (HYP 7.0 used Unstop). Ensure the active HYP 8.0 registration link is updated before sharing publicly.',
+      'Registration is to be done in the Unstop Platform.',
   },
   {
     question: 'Where will the hackathon be held?',
     answer:
-      'HYP 7.0 took place offline at the Activity Block, HITAM (Hyderabad Institute of Technology and Management), Gowdavelly, Near Kompally, Medchal, Hyderabad. Confirm the exact HYP 8.0 hall/block once scheduled.',
+      'Hackathon will be held at the Activity Block, HITAM (Hyderabad Institute of Technology and Management), Gowdavelly, Near Kompally, Medchal, Hyderabad.'
   },
   {
     question: 'What should I bring to the hackathon?',
