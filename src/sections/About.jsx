@@ -60,8 +60,8 @@ export function About() {
             <SectionHeader
               code="SEC // 02"
               kicker="About The Event"
-              title="Built For Serious"
-              accentWord="Builders"
+              title="Welcome Home"
+              accentWord="Hackers"
               description="HYP 8.0 (Hack Your Potential) marks the eighth edition of HITAM Hackathon Club's flagship 24-hour hackathon. Focused on practical engineering, rapid prototyping, and collaborative problem-solving, the event brings together students from HITAM and other colleges to develop innovative solutions to real-world challenges."
             />
 

@@ -229,7 +229,7 @@ export const scheduleItems = [
   {
     day: 'Day 1',
     time: '09:00AM',
-    title: 'On-Site Registration Opens',
+    title: 'On-Site Verification Opens',
     description:
       'Check-in begins at the venue. Bring your college ID cards for team verification.',
     tag: 'CHECK-IN',
